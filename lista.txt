@@ -1,4 +1,3 @@
-banana
-manga
-acerola
-limao
+gato
+cavalo
+cobra
